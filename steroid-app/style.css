@@ -1,0 +1,124 @@
+:root {
+    --rank5: #d32f2f;
+    --rank4: #ef6c00;
+    --rank3: #fbc02d;
+    --rank2: #388e3c;
+    --rank1: #1976d2;
+}
+
+body { 
+    font-family: -apple-system, "Helvetica Neue", "Hiragino Sans", sans-serif; 
+    background: #f0f2f5; 
+    margin: 0; 
+    color: #333;
+}
+
+header { 
+    position: sticky; 
+    top: 0; 
+    background: rgba(255, 255, 255, 0.95); 
+    backdrop-filter: blur(10px);
+    padding: 15px; 
+    border-bottom: 1px solid #e0e0e0; 
+    z-index: 100; 
+}
+
+#searchInput { 
+    width: 100%; 
+    padding: 14px; 
+    font-size: 17px; 
+    border: 1px solid #ddd; 
+    border-radius: 12px; 
+    box-sizing: border-box; 
+    background: #f8f8f8;
+    transition: 0.2s;
+}
+
+#searchInput:focus {
+    background: #fff;
+    border-color: #007aff;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(0,122,255,0.1);
+}
+
+.card {
+    background: #fff;
+    margin: 10px 12px;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    transition: transform 0.1s;
+}
+
+.card:active {
+    transform: scale(0.98);
+}
+
+.card-content {
+    display: flex;
+    align-items: stretch;
+}
+
+.rank-indicator {
+    width: 8px;
+    flex-shrink: 0;
+}
+
+.text-group {
+    padding: 12px 15px;
+    flex-grow: 1;
+}
+
+.rank-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 4px;
+}
+
+.rank-tag {
+    font-size: 11px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.drug-name { 
+    font-size: 18px; 
+    font-weight: 700; 
+    margin: 2px 0;
+    line-height: 1.3;
+}
+
+.drug-type { 
+    font-size: 13px; 
+    color: #888; 
+    margin-top: 2px;
+}
+
+/* 強さ別の配色適用 */
+.rank-5 .rank-indicator { background: var(--rank5); }
+.rank-5 .rank-tag { color: var(--rank5); }
+
+.rank-4 .rank-indicator { background: var(--rank4); }
+.rank-4 .rank-tag { color: var(--rank4); }
+
+.rank-3 .rank-indicator { background: var(--rank3); }
+.rank-3 .rank-tag { color: var(--rank3); }
+
+.rank-2 .rank-indicator { background: var(--rank2); }
+.rank-2 .rank-tag { color: var(--rank2); }
+
+.rank-1 .rank-indicator { background: var(--rank1); }
+.rank-1 .rank-tag { color: var(--rank1); }
+
+/* 在庫外のスタイル */
+.not-in-stock { background-color: #fafafa; }
+.external-label {
+    font-size: 10px;
+    background: #eee;
+    color: #777;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-weight: bold;
+}
